@@ -27,6 +27,9 @@ import ReactHtmlParser from 'html-react-parser'
 import LPS from "./LPS"
 import Carrusel from "./Carrusel"
 import FMCarrusel from "./FMCarrusel"
+import Noticia from "./Noticia.tsx"
+import { noticias } from "../data/noticias.ts"
+import Noticias from "./Noticias.tsx"
 export default function ({ subenlaces, subenlaces_en }) {
     const idioma = Cookies.get("idioma") || 'es'
     const parse = ReactHtmlParser
@@ -74,7 +77,8 @@ export default function ({ subenlaces, subenlaces_en }) {
             <LPS subenlace={subenlaces[3]} subenlace_en={subenlaces_en[3]} imgs={[carrusel5, carrusel13]} texto={idioma == "en" ? "PLC-HMI automation and programming of machines and production lines, including <span>manufacturing and installation of control panels and automation systems</span>..." : "Automatización y programación PLC-HMI de máquinas y líneas de producción, incluyendo <span>fabricación e instalación de cuadros y automatismos</span>..."} />
         </div>
         <br />
-        <hr />
+        <Noticias idioma={idioma}/>
+        <hr/>
         <br />
         <Carrusel imagenes={[carrusel1, carrusel2, carrusel3, carrusel4, carrusel5, carrusel6, carrusel7, carrusel8, carrusel9, carrusel10, carrusel11, carrusel12, carrusel13, carrusel14, carrusel15, carrusel16, carrusel17]} />
         <a className='aqua' href="https://www.linkedin.com/company/asinova-soluciones?trk=eml-company_page_created-body-view_cp_button&midToken=AQGSTYPgQU6OoA&fromEmail=fromEmail&ut=3f3-xZx1gam7c1"><img src={linkedin} className="linkedin" />{idioma == "en" ? "View the profile of ASINOVA INDUSTRIAL PROGRAMMING" : "Ver el perfil de ASINOVA PROGRAMACION INDUSTRIAL"}</a>
