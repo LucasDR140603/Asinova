@@ -11,8 +11,9 @@ export default function Noticias({idioma,limite=3}:Props){
     return(
         <section aria-labelledby="titulo-noticias">
             <hr/>
-            <h2 id='titulo-noticias' style={{textAlign:'center'}}>{idioma=='en'?'LATEST NEWS':'ÚLTIMAS NOTICIAS'}</h2>
+            <h1 id='titulo-noticias' style={{textAlign:'center'}}>{idioma=='en'?'LATEST NEWS':'ÚLTIMAS NOTICIAS'}</h1>
             <hr/>
+            <br />
             <div style={{ display: 'grid', gap: '2rem',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',placeItems:'center' }}>
                 {ultimas.map(n => <Noticia key={n.id} noticia={n} idioma={idioma} />)}

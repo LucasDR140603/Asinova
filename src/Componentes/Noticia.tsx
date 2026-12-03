@@ -7,14 +7,14 @@ interface Props{
 export default function Noticia({noticia,idioma}:Props){
     const fecha = new Intl.DateTimeFormat(idioma, { dateStyle: 'long' })
     .format(new Date(noticia.fecha))
-    return <Card component='article' sx={{ width: '100%', maxWidth: 900 }}>
+    return <Card component='article' sx={{ width: '100%', maxWidth: 900,height:'100%' }}>
         <CardMedia
             component={noticia.component}
             src={noticia.src[idioma]}
             title={noticia.titulo[idioma]}
             controls
             playsInline
-            sx={['video','iframe'].includes(noticia.component+"")?{ aspectRatio: '16/9', backgroundColor: 'black' }:{}}
+            sx={{...(['video','iframe'].includes(noticia.component+"")?{ aspectRatio: '16/9' }:{}),backgroundColor:'black'}}
         />
         <CardContent>
             <Typography variant='overline'>{fecha}</Typography>

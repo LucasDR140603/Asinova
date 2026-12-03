@@ -78,6 +78,7 @@ export default function ({ subenlaces, subenlaces_en }) {
         </div>
         <br />
         <Noticias idioma={idioma}/>
+        <br />
         <hr/>
         <br />
         <Carrusel imagenes={[carrusel1, carrusel2, carrusel3, carrusel4, carrusel5, carrusel6, carrusel7, carrusel8, carrusel9, carrusel10, carrusel11, carrusel12, carrusel13, carrusel14, carrusel15, carrusel16, carrusel17]} />
