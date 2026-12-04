@@ -7,8 +7,8 @@ import cocedor from '../Img/Cocedor.jpg'
 import carrusel14 from '../Img/Carrusel14.png'
 import carrusel13 from '../Img/Carrusel13.png'
 import linkedin from '../Img/linkedin.png'
-import i1 from '../Img/I1.png'
-import fieldbus from '../Img/Fieldbus.png'
+import i1 from '../Img/I1.jpeg'
+import fieldbus from '../Img/Fieldbus.jpeg'
 import piramide from '../Img/Piramide.png'
 import { Link,Routes,Route } from "react-router-dom"
 import NoEncontrado from "./NoEncontrado"
@@ -28,18 +28,13 @@ export default function({subenlaces,subenlaces_en,subpages}){
                         <Tab key={i} component={Link} label={x.toUpperCase().replace(' ',' - ')} value={'/productos-y-servicios/'+url(x)} to={'/productos-y-servicios/'+url(x)}/>
                     ))}
                 </Tabs>
-                {/* <div className="flex" style={{flexDirection:'column',gap:'1rem',width:'100%'}}>
-                {subenlaces.map((x,i)=>(
-                    <Link style={{boxSizing:'border-box',width:'100%',textAlign:'center',fontWeight:'bold',letterSpacing:'1px'}} className={reemplazarAcentos(location.pathname).includes(url(x))?'marcado':'enlace'} to={'/productos-y-servicios/'+url(x)}>{(idioma=='en'?subenlaces_en[i]:x).replace(' ',' - ')}</Link>
-                ))}
-                </div> */}
                 <a className='aqua' href='https://www.linkedin.com/company/asinova-soluciones?trk=eml-company_page_created-body-view_cp_button&midToken=AQGSTYPgQU6OoA&fromEmail=fromEmail&ut=3f3-xZx1gam7c1'><img src={linkedin}/>{idioma=="en"?"Asinova on LinkedIn":"Asinova en linkedin"}</a>
                 <div style={{minWidth:'100%'}}>
-                    <img src={i1} style={{backgroundColor:'white',width:'100%'}}/>
+                    <img src={i1} style={{height:'20vmin',width:'100%'}}/>
                     <p style={{fontSize:'0.9rem'}}>{idioma=="en"?"PC, PLC, HMI, SCADA programming":"Programación PC, PLC, HMI, SCADA"}</p>
                 </div>
                 <div style={{minWidth:'100%'}}>
-                    <img src={fieldbus} style={{backgroundColor:'white',width:'100%'}}/>
+                    <img src={fieldbus} style={{height:'20vmin',width:'100%'}}/>
                     <p style={{fontSize:'0.9rem'}}>{idioma=="en"?"Industrial Field Bus (FieldBus)":"Bus de Campo Industrial (FieldBus)"}</p>
                 </div>
                 <div className='flex' style={{minWidth:'100%',width:'min-content'}}>

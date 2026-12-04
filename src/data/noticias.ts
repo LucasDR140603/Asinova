@@ -25,6 +25,17 @@ export const noticias:noticia[]=[
     },
     {
         id:'planta-recuperacion-sogama',
+        fecha:'2026-02-17',
+        titulo:{es:'Programación de Planta de Tratamiento de la Fracción Resto de COGERSA',en:'COGERSA Waste Treatment Plant Programming'},
+        resumen:{
+            es:'',
+            en:''
+        },
+        src:{es:'https://www.youtube.com/embed/5SeKGC9FIoY?si=6wiapg-0Vak-IBac',en:'https://www.youtube.com/embed/5SeKGC9FIoY?si=6wiapg-0Vak-IBac'},
+        component:'iframe'
+    },
+    {
+        id:'planta-recuperacion-sogama',
         fecha:'2018-12-28',
         titulo:{es:'Programación de Planta de Recuperación de Materiales en Sogama',en:'Programming for the Materials Recovery Facility at Sogama'},
         resumen:{
@@ -34,15 +45,5 @@ export const noticias:noticia[]=[
         src:{es:'https://www.youtube.com/embed/eEOyw8b5Qv0?si=MoNwtDDBf3HD0VD-',en:'https://www.youtube.com/embed/eEOyw8b5Qv0?si=MoNwtDDBf3HD0VD-'},
         component:'iframe'
     },
-    {
-        id:'planta-recuperacion-sogama',
-        fecha:'2016-02-17',
-        titulo:{es:'Programación de Planta de Tratamiento de la Fracción Resto de COGERSA',en:'COGERSA Waste Treatment Plant Programming'},
-        resumen:{
-            es:'',
-            en:''
-        },
-        src:{es:'https://www.youtube.com/embed/5SeKGC9FIoY?si=6wiapg-0Vak-IBac',en:'https://www.youtube.com/embed/5SeKGC9FIoY?si=6wiapg-0Vak-IBac'},
-        component:'iframe'
-    },
+    
 ]

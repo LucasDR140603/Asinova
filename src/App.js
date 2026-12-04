@@ -1,4 +1,4 @@
-import logo from './Img/Asinova.png';
+import logo from './Img/LogoAsinova.svg';
 import './App.css';
 import { Link,Navigate,Routes,Route,useLocation } from 'react-router-dom';
 import { useEffect,useRef,useState } from 'react';
@@ -79,11 +79,6 @@ function App() {
               <div></div>
               <div></div>
             </div>
-            {/* <div className='enlaces'>
-              {enlaces.map((x,i)=>(
-                <Link to={'/'+url(x)} className={reemplazarAcentos(location).includes(url(x)) || (i==0 && location.length==0)?'marcado':'enlace'}>{(idioma=="en"?enlaces_en[i]:x).toUpperCase()}</Link>
-              ))}
-            </div> */}
             <Tabs className='tabs' value={activeValue}>
               {enlaces.map((x,i)=><Tab key={i} component={Link} label={x.toUpperCase()} value={i==0?'':url(x)} to={i==0?'':url(x)}/>)}
             </Tabs>
@@ -114,8 +109,7 @@ function App() {
         <main>
           <div className='content'>
             <div className="logo-titulo">
-              <img src={logo} className="logo"/>
-              <h1 className='subtitulo'>INDUSTRIAL SOFTWARE & AUTOMATION</h1>
+              <img src={logo}/>
             </div>
             <Routes>
               <Route path={'/'+url(enlaces[0])} element={<Navigate to={'/'}/>}/>
