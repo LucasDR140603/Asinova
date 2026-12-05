@@ -25,7 +25,7 @@ export default function({subenlaces,subenlaces_en,subpages}){
                     sx={{ borderRight: 1, borderColor: 'divider',width:'100%' }}
                 >
                     {subenlaces.map((x,i)=>(
-                        <Tab key={i} component={Link} label={x.toUpperCase().replace(' ',' - ')} value={'/productos-y-servicios/'+url(x)} to={'/productos-y-servicios/'+url(x)}/>
+                        <Tab key={i} component={Link} label={x.toUpperCase().replace(' ',' - ')} value={'/productos-y-servicios/'+url(x)} to={'/productos-y-servicios/'+url(x)} sx={{maxWidth:'none'}}/>
                     ))}
                 </Tabs>
                 <a className='aqua' href='https://www.linkedin.com/company/asinova-soluciones?trk=eml-company_page_created-body-view_cp_button&midToken=AQGSTYPgQU6OoA&fromEmail=fromEmail&ut=3f3-xZx1gam7c1'><img src={linkedin}/>{idioma=="en"?"Asinova on LinkedIn":"Asinova en linkedin"}</a>
