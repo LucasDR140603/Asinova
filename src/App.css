@@ -381,6 +381,9 @@ span{
   font-size: 0.75rem;
   padding-bottom: 1rem;
 }
+.centro p{
+  text-align: center;
+}
 .centro,.centro img{
   display: block;
   margin: 0 auto;

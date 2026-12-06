@@ -7,8 +7,8 @@ import cocedor from '../Img/Cocedor.jpg'
 import carrusel14 from '../Img/Carrusel14.png'
 import carrusel13 from '../Img/Carrusel13.png'
 import linkedin from '../Img/linkedin.png'
-import i1 from '../Img/I1.jpeg'
-import fieldbus from '../Img/Fieldbus.jpeg'
+import fabricantes from '../Img/Fabricantes.png'
+import protocolos from '../Img/Protocolos.png'
 import piramide from '../Img/Piramide.png'
 import { Link,Routes,Route } from "react-router-dom"
 import NoEncontrado from "./NoEncontrado"
@@ -30,12 +30,12 @@ export default function({subenlaces,subenlaces_en,subpages}){
                 </Tabs>
                 <a className='aqua' href='https://www.linkedin.com/company/asinova-soluciones?trk=eml-company_page_created-body-view_cp_button&midToken=AQGSTYPgQU6OoA&fromEmail=fromEmail&ut=3f3-xZx1gam7c1'><img src={linkedin}/>{idioma=="en"?"Asinova on LinkedIn":"Asinova en linkedin"}</a>
                 <div style={{minWidth:'100%'}}>
-                    <img src={i1} style={{height:'20vmin',width:'100%'}}/>
-                    <p style={{fontSize:'0.9rem'}}>{idioma=="en"?"PC, PLC, HMI, SCADA programming":"Programación PC, PLC, HMI, SCADA"}</p>
+                    <img src={fabricantes} style={{height:'20vmin',width:'100%'}}/>
+                    <p style={{fontSize:'0.9rem',textAlign:'center',lineHeight:'0.25'}}>{idioma=="en"?"PC, PLC, HMI, SCADA programming":"Programación PC, PLC, HMI, SCADA"}</p>
                 </div>
                 <div style={{minWidth:'100%'}}>
-                    <img src={fieldbus} style={{height:'20vmin',width:'100%'}}/>
-                    <p style={{fontSize:'0.9rem'}}>{idioma=="en"?"Industrial Field Bus (FieldBus)":"Bus de Campo Industrial (FieldBus)"}</p>
+                    <img src={protocolos} style={{height:'20vmin',width:'100%'}}/>
+                    <p style={{fontSize:'0.9rem',textAlign:'center',lineHeight:'0.25'}}>{idioma=="en"?"Industrial Field Bus (FieldBus)":"Bus de Campo Industrial (FieldBus)"}</p>
                 </div>
                 <div className='flex' style={{minWidth:'100%',width:'min-content'}}>
                     <img src={piramide}/>

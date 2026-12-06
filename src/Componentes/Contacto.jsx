@@ -1,7 +1,7 @@
 import { useEffect,useRef,useState } from "react"
 import linkedin from '../Img/linkedin.png'
-import i1 from '../Img/I1.jpeg'
-import fieldbus from '../Img/Fieldbus.jpeg'
+import fabricantes from '../Img/Fabricantes.png'
+import protocolos from '../Img/Protocolos.png'
 import piramide from '../Img/Piramide.png'
 import ReactHtmlParser from 'html-react-parser'
 import axios from "axios"
@@ -98,12 +98,12 @@ export default function({}){
             <div style={{flexDirection:'column',alignItems:'start',gap:'1rem'}} className='flex visible min1100'>
                 <a className='aqua' href='https://www.linkedin.com/company/asinova-soluciones?trk=eml-company_page_created-body-view_cp_button&midToken=AQGSTYPgQU6OoA&fromEmail=fromEmail&ut=3f3-xZx1gam7c1'><img src={linkedin}/>{idioma=="en"?"Asinova on LinkedIn":"Asinova en linkedin"}</a>
                 <div style={{minWidth:'100%'}}>
-                    <img src={i1} style={{width:'100%',height:'20vmin'}}/>
-                    <p style={{fontSize:'0.9rem'}}>{idioma=="en"?"PC, PLC, HMI, SCADA programming":"Programación PC, PLC, HMI, SCADA"}</p>
+                    <img src={fabricantes} style={{width:'100%',height:'20vmin'}}/>
+                    <p style={{fontSize:'0.9rem',textAlign:'center',lineHeight:'0.25'}}>{idioma=="en"?"PC, PLC, HMI, SCADA programming":"Programación PC, PLC, HMI, SCADA"}</p>
                 </div>
                 <div style={{minWidth:'100%'}}>
-                    <img src={fieldbus} style={{width:'100%',height:'20vmin'}}/>
-                    <p style={{fontSize:'0.9rem'}}>{idioma=="en"?"Industrial Field Bus (FieldBus)":"Bus de Campo Industrial (FieldBus)"}</p>
+                    <img src={protocolos} style={{width:'100%',height:'20vmin'}}/>
+                    <p style={{fontSize:'0.9rem',textAlign:'center',lineHeight:'0.25'}}>{idioma=="en"?"Industrial Field Bus (FieldBus)":"Bus de Campo Industrial (FieldBus)"}</p>
                 </div>
                 <div className='flex' style={{minWidth:'100%',width:'min-content'}}>
                     <img src={piramide}/>

@@ -1,7 +1,7 @@
 import Cookies from "js-cookie"
-import i1 from '../Img/I1.jpeg'
+import fabricantes from '../Img/Fabricantes.png'
 import piramide from '../Img/Piramide.png'
-import fieldbus from '../Img/Fieldbus.jpeg'
+import protocolos from '../Img/Protocolos.png'
 import carrusel17 from '../Img/Carrusel17.png'
 import carrusel15 from '../Img/Carrusel15.jpg'
 import cocedor from '../Img/Cocedor.jpg'
@@ -33,7 +33,7 @@ export default function ({ subenlaces, subenlaces_en }) {
         <div className="flex min1100" style={{ gap: '2rem' }}>
             <div>
                 <div className='img-texto centro'>
-                    <img src={i1} style={{ height: '20vmin' }} className='img-pagina' />
+                    <img src={fabricantes} style={{ height: '20vmin' }} className='img-pagina' />
                     <p>{idioma == "en" ? "PC, PLC, SCADA, HMI, Database programming..." : "Programación PC, PLC, SCADA, HMI, Bases de Datos..."}</p>
                 </div>
                 <div className='img-texto centro'>
@@ -45,7 +45,7 @@ export default function ({ subenlaces, subenlaces_en }) {
                 <p style={{ textAlign: 'justify' }}>{parse(idioma == "en" ? "With extensive experience in various industrial sectors (<span>Food, Automotive, Renewables, etc.</span>), <span>ASINOVA</span> offers you industrial programming and automation services and products adapted to your needs, using the latest technologies <span>PC - DATABASES - PLC - HMI - SCADA - FIELDBUS - ARTIFICIAL VISION - WEIGHING - RFID AND OPTICAL IDENTIFICATION</span> among others." : "Con una amplia experiencia en diversos sectores industriales (<span>Alimentación, Automóvil, Renovables, etc.</span>), <span>ASINOVA</span> le ofrece servicios y productos de programación y automatización industrial adaptados a sus necesidades, empleando para ello las últimas tecnologías <span>PC - BASES DE DATOS - PLC - HMI - SCADA - FIELDBUS - VISION ARTIFICIAL - PESAJE - IDENTIFICACION RFID Y OPTICA</span> entre otras.")}</p>
                 <br />
                 <div className='img-texto centro'>
-                    <img src={fieldbus} style={{ height: '20vmin'  }} className='fieldbus' />
+                    <img src={protocolos} style={{ height: '20vmin'  }} className='fieldbus' />
                     <p>{idioma == "en" ? "Industrial Field Bus (FieldBus)" : "Bus de Campo Industrial (FieldBus)"}</p>
                 </div>
             </div>
