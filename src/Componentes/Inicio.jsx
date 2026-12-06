@@ -30,38 +30,54 @@ export default function ({ subenlaces, subenlaces_en }) {
     const idioma = Cookies.get("idioma") || 'es'
     const parse = ReactHtmlParser
     return <>
-        <div className="flex min1100" style={{ gap: '2rem' }}>
-            <div>
-                <div className='img-texto centro'>
-                    <img src={fabricantes} style={{ height: '20vmin' }} className='img-pagina' />
-                    <p>{idioma == "en" ? "PC, PLC, SCADA, HMI, Database programming..." : "Programación PC, PLC, SCADA, HMI, Bases de Datos..."}</p>
-                </div>
-                <div className='img-texto centro'>
-                    <img src={piramide} />
-                    <p>{idioma == "en" ? "Traceability, MES, ERP Integration..." : "Integración Trazabilidad, MES, ERP..."}</p>
-                </div>
-            </div>
+        <div>
             <div>
                 <p style={{ textAlign: 'justify' }}>{parse(idioma == "en" ? "With extensive experience in various industrial sectors (<span>Food, Automotive, Renewables, etc.</span>), <span>ASINOVA</span> offers you industrial programming and automation services and products adapted to your needs, using the latest technologies <span>PC - DATABASES - PLC - HMI - SCADA - FIELDBUS - ARTIFICIAL VISION - WEIGHING - RFID AND OPTICAL IDENTIFICATION</span> among others." : "Con una amplia experiencia en diversos sectores industriales (<span>Alimentación, Automóvil, Renovables, etc.</span>), <span>ASINOVA</span> le ofrece servicios y productos de programación y automatización industrial adaptados a sus necesidades, empleando para ello las últimas tecnologías <span>PC - BASES DE DATOS - PLC - HMI - SCADA - FIELDBUS - VISION ARTIFICIAL - PESAJE - IDENTIFICACION RFID Y OPTICA</span> entre otras.")}</p>
-                <br />
-                <div className='img-texto centro'>
-                    <img src={protocolos} style={{ height: '20vmin'  }} className='fieldbus' />
-                    <p>{idioma == "en" ? "Industrial Field Bus (FieldBus)" : "Bus de Campo Industrial (FieldBus)"}</p>
-                </div>
             </div>
+            <br/>
             <div>
                 <p>{idioma == "en" ? "We help you control and optimize the efficiency of your production process by integrating your machines with your information systems, thereby achieving the following benefits:" : "Le ayudamos a controlar y a optimizar la eficiencia de su proceso productivo, integrando sus máquinas con sus sistemas de información y obteniendo con ello los siguientes beneficios:"}</p>
-                <ul>
-                    <li>{parse(idioma == "en" ? "Improving the <span>Efficiency</span> of your Production Lines." : "Mejora de la <span>Eficiencia</span> de sus Líneas de Producción.")}</li>
-                    <li>{parse(idioma == "en" ? "<span>Traceability</span> Automation." : "Automatización de <span>Trazabilidad</span>.")}</li>
-                    <li>{parse(idioma == "en" ? "<span>Real-Time Information</span> Availability." : "Disponibilidad de <span>Información en Tiempo Real</span>.")}</li>
-                    <li>{idioma == "en" ? "Decision-making automation." : "Automatización de toma de decisiones."}</li>
-                    <li>{idioma == "en" ? "Reduction of data entry work." : "Reducción de trabajo de introducción de datos."}</li>
-                    <li>{parse(idioma == "en" ? "Improved response in <span>Audits</span>." : "Mejora de respuesta en <span>Auditorías</span>.")}</li>
-                    <li>{parse(idioma == "en" ? "Custom <span>integration</span> with <span>MES and ERP</span> systems." : "<span>Integración</span> a medida con sistemas <span>MES y ERP</span>.")}</li>
-                </ul>
+                <br/>
+                <div className="flex min1100">
+                    <ul>
+                        <li>{parse(idioma == "en" ? "Improving the <span>Efficiency</span> of your Production Lines." : "Mejora de la <span>Eficiencia</span> de sus Líneas de Producción.")}</li>
+                        <li>{parse(idioma == "en" ? "<span>Traceability</span> Automation." : "Automatización de <span>Trazabilidad</span>.")}</li>
+                        <li>{parse(idioma == "en" ? "<span>Real-Time Information</span> Availability." : "Disponibilidad de <span>Información en Tiempo Real</span>.")}</li>
+                        <li>{idioma == "en" ? "Decision-making automation." : "Automatización de toma de decisiones."}</li>
+                        <li>{idioma == "en" ? "Reduction of data entry work." : "Reducción de trabajo de introducción de datos."}</li>
+                        <li>{parse(idioma == "en" ? "Improved response in <span>Audits</span>." : "Mejora de respuesta en <span>Auditorías</span>.")}</li>
+                        <li>{parse(idioma == "en" ? "Custom <span>integration</span> with <span>MES and ERP</span> systems." : "<span>Integración</span> a medida con sistemas <span>MES y ERP</span>.")}</li>
+                    </ul>
+                    <div className='img-texto centro'>
+                        <img src={fabricantes} style={{ height: '20vmin' }} className='img-pagina' />
+                        <p>{idioma == "en" ? "PC, PLC, SCADA, HMI, Database programming..." : "Programación PC, PLC, SCADA, HMI, Bases de Datos..."}</p>
+                    </div>
+                    <div className='img-texto centro'>
+                        <img src={piramide} />
+                        <p>{idioma == "en" ? "Traceability, MES, ERP Integration..." : "Integración Trazabilidad, MES, ERP..."}</p>
+                    </div>
+                    <div className='img-texto centro'>
+                        <img src={protocolos} style={{ height: '20vmin'  }} className='fieldbus' />
+                        <p>{idioma == "en" ? "Industrial Field Bus (FieldBus)" : "Bus de Campo Industrial (FieldBus)"}</p>
+                    </div>
+                </div>
+                
             </div>
         </div>
+        {/* <div className='flex min1100'>
+            <div className='img-texto centro'>
+                <img src={fabricantes} style={{ height: '20vmin' }} className='img-pagina' />
+                <p>{idioma == "en" ? "PC, PLC, SCADA, HMI, Database programming..." : "Programación PC, PLC, SCADA, HMI, Bases de Datos..."}</p>
+            </div>
+            <div className='img-texto centro'>
+                <img src={piramide} />
+                <p>{idioma == "en" ? "Traceability, MES, ERP Integration..." : "Integración Trazabilidad, MES, ERP..."}</p>
+            </div>
+            <div className='img-texto centro'>
+                <img src={protocolos} style={{ height: '20vmin'  }} className='fieldbus' />
+                <p>{idioma == "en" ? "Industrial Field Bus (FieldBus)" : "Bus de Campo Industrial (FieldBus)"}</p>
+            </div>
+        </div> */}
         <hr />
         <h1 style={{ textAlign: 'center' }}>{(idioma == "en" ? "Product and Service Lines" : "Líneas de Producto y Servicio").toUpperCase()}</h1>
         <hr />
