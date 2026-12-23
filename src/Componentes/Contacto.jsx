@@ -78,7 +78,7 @@ export default function({}){
                 mensaje:"Nombre: "+nombre+"\nEmpresa: "+empresa+"\nEmail: "+email+"\n"+mensaje,
                 captchaToken:token
             }
-            axios.post('https://www.asinova.es/webapi/gmail',gmail).then(res=>{
+            axios.post('/webapi/gmail',gmail).then(res=>{
                 if (res.data.mensaje=="Correo enviado correctamente"){
                     setAcierto(true)
                 }
