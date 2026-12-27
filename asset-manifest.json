@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/static/css/main.79de9843.css",
-    "main.js": "/static/js/main.51122579.js",
-    "static/js/453.8894421c.chunk.js": "/static/js/453.8894421c.chunk.js",
+    "main.css": "/static/css/main.c1d215ea.css",
+    "main.js": "/static/js/main.896e8935.js",
+    "static/js/453.33fa6b05.chunk.js": "/static/js/453.33fa6b05.chunk.js",
     "static/media/Carrusel4.png": "/static/media/Carrusel4.cda76b1e27c82670d53e.png",
     "static/media/Carrusel1.png": "/static/media/Carrusel1.5541b5195c1996f32ae3.png",
     "static/media/Carrusel2.png": "/static/media/Carrusel2.0e3b7e2e96010100b35e.png",
@@ -46,12 +46,12 @@
     "static/media/FondoFuturista.svg": "/static/media/FondoFuturista.9993d279dba7147af3f5.svg",
     "static/media/LogoAsinova.svg": "/static/media/LogoAsinova.ac0fa8587fe2258aba8534b17edf14c8.svg",
     "index.html": "/index.html",
-    "main.79de9843.css.map": "/static/css/main.79de9843.css.map",
-    "main.51122579.js.map": "/static/js/main.51122579.js.map",
-    "453.8894421c.chunk.js.map": "/static/js/453.8894421c.chunk.js.map"
+    "main.c1d215ea.css.map": "/static/css/main.c1d215ea.css.map",
+    "main.896e8935.js.map": "/static/js/main.896e8935.js.map",
+    "453.33fa6b05.chunk.js.map": "/static/js/453.33fa6b05.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.79de9843.css",
-    "static/js/main.51122579.js"
+    "static/css/main.c1d215ea.css",
+    "static/js/main.896e8935.js"
   ]
 }
